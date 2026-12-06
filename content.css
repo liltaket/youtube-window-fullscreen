@@ -1,0 +1,91 @@
+/* The button: size and placement are inherited from .ytp-button */
+.ytwf-button svg path, .ytwf-button svg rect { fill: none; stroke: #fff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.ytwf-button svg .ytwf-fill { fill: #fff; stroke: none; }
+.ytwf-button .ytwf-icon-on { display: none; }
+html.ytwf-active .ytwf-button .ytwf-icon-off { display: none; }
+html.ytwf-active .ytwf-button .ytwf-icon-on { display: inline; }
+
+/* Active mode: the player fills the whole browser window */
+html.ytwf-active, html.ytwf-active body { overflow: hidden !important; }
+
+html.ytwf-active [data-ytwf-anc] {
+  contain: none !important;
+  transform: none !important;
+  filter: none !important;
+  perspective: none !important;
+  backdrop-filter: none !important;
+  will-change: auto !important;
+  z-index: 2147483646 !important;
+}
+
+html.ytwf-active #movie_player {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  z-index: 2147483647 !important;
+  background: #000 !important;
+}
+
+html.ytwf-active #movie_player .html5-video-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+html.ytwf-active #movie_player video.html5-main-video {
+  width: 100% !important;
+  height: 100% !important;
+  left: 0 !important;
+  top: 0 !important;
+  object-fit: contain !important;
+}
+
+html.ytwf-active #movie_player .ytp-chrome-bottom {
+  width: calc(100% - 24px) !important;
+  left: 12px !important;
+}
+
+/* Hide the theater mode button */
+.ytp-size-button { display: none !important; }
+
+/* Hide ambient mode (the glow around the video) */
+#cinematics, #cinematics-container, #cinematics-full-bleed-container {
+  display: none !important;
+}
+
+/* Hover tooltip, styled after YouTube's own */
+.ytwf-tooltip {
+  position: absolute;
+  z-index: 1003;
+  top: 0; left: 0;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.45);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: #eee;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 15px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s cubic-bezier(0.05, 0, 0, 1), visibility 0.15s;
+}
+.ytwf-tooltip.ytwf-tooltip-show { opacity: 1; visibility: visible; }
+.ytwf-tooltip .ytwf-kbd {
+  margin-left: 4px;
+  padding: 0 2px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  color: #fff;
+}
+.ytwf-tooltip .ytwf-kbd:empty { display: none; }

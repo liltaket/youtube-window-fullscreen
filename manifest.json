@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Window Fullscreen",
+  "version": "1.1.0",
+  "description": "Adds a button to the YouTube player that makes the video fill the browser window instead of the whole screen. Shortcut: W.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-window-fullscreen@bruno.local",
+      "strict_min_version": "115.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "homepage_url": "https://github.com/liltaket/youtube-window-fullscreen"
+}
