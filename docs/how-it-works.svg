@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" font-family="Inter, Roboto, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1c21"/><stop offset="1" stop-color="#0c0c0e"/></linearGradient>
+    <g id="play"><circle r="17" fill="#000" fill-opacity=".55"/><path d="M-5.5 -8.5v17l14.5-8.5z" fill="#fff"/></g>
+  </defs>
+  <rect width="960" height="340" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="338" rx="21" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"/>
+
+  <!-- Normal fullscreen -->
+  <g transform="translate(48 56)">
+    <rect width="384" height="164" rx="10" fill="#0b0b0d" stroke="#fff" stroke-opacity=".4" stroke-width="3"/>
+    <rect x="8" y="8" width="368" height="148" rx="4" fill="#d9d9de"/>
+    <use href="#play" x="192" y="82"/>
+    <path d="M170 172h44l10 22h-64z" fill="#fff" fill-opacity=".25"/>
+    <text x="192" y="236" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Normal fullscreen</text>
+    <text x="192" y="262" text-anchor="middle" font-size="15" fill="#9d9da8">Takes the whole monitor</text>
+  </g>
+
+  <!-- Window fullscreen -->
+  <g transform="translate(528 56)">
+    <rect width="384" height="164" rx="10" fill="#0b0b0d" stroke="#fff" stroke-opacity=".4" stroke-width="3"/>
+    <rect x="8" y="8" width="180" height="148" rx="4" fill="#d9d9de"/>
+    <use href="#play" x="98" y="82"/>
+    <rect x="196" y="8" width="180" height="148" rx="4" fill="#fff" fill-opacity=".08"/>
+    <g stroke="#fff" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"><path d="M214 34h110M214 54h140M214 74h96M214 94h124M214 114h70"/></g>
+    <path d="M170 172h44l10 22h-64z" fill="#fff" fill-opacity=".25"/>
+    <text x="192" y="236" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Window fullscreen</text>
+    <text x="192" y="262" text-anchor="middle" font-size="15" fill="#9d9da8">Fills only the browser window, the rest stays usable</text>
+  </g>
+</svg>
